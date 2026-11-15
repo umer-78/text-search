@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en" data-scene="engine" data-fx-compact="">
+<html lang="en" data-scene="bm25" data-fx-compact="" data-look="robotoslab" data-hero="left" data-card="solid" data-motif="noise" data-backdrop="stars">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#2563eb" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#496fd1" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0f19" media="(prefers-color-scheme: dark)">
   <title>textsearch — Search Engine Demo</title>
   <meta property="og:type" content="website">
   <meta property="og:title" content="textsearch — Search Engine Demo">
@@ -465,7 +465,7 @@ html.mk-pre header.top, html.mk-pre main section, html.mk-pre section.card, html
 <script>(function(){try{if(!(matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){var r=document.documentElement;r.classList.add('mk-pre');setTimeout(function(){r.classList.remove('mk-pre')},2200)}}catch(e){}})();</script>
 <!-- /motion-kit:head -->
 <!-- fx:v2 -->
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600;800&family=Roboto:wght@400;500&family=Roboto+Mono:wght@400;600&display=swap" id="fx-fonts">
 <link rel="stylesheet" href="fx.css">
 <style>:root { --fx-2: #06b6d4; --fx-3: #f59e0b; }</style>
 <!-- /fx:v2 -->
@@ -479,6 +479,11 @@ html.mk-pre header.top, html.mk-pre main section, html.mk-pre section.card, html
 <meta property="og:image:alt" content="textsearch — Search Engine Demo: the live demo">
 <meta name="twitter:card" content="summary_large_image">
 <!-- /og -->
+<style id="fx-look">:root[data-look] { --font: 'Roboto', system-ui, -apple-system, "Segoe UI", sans-serif; --fx-display: 'Roboto Slab', Georgia, serif; --mono: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; --fx-display-weight: 800; --fx-tracking: -0.025em; --fx-title-case: none; --fx-radius: 16px; --fx-hero-radius: 26px; --fx-control-radius: 14px; --accent: #496fd1; --accent-hover: #395dbc; --accent-soft: #ecf2ff; --accent-glow: rgb(73 111 209 / 0.16); --on-accent: #ffffff; --fx-2: #838f1a; --fx-3: #9ba91f; --bg: #f6f9ff; --bg-elevated: #fdfdff; --surface: #fefeff; --surface-2: #eff4fd; --surface-3: #e6ebf6; --border: #d8deea; --border-strong: #bec4d2; --line: #d8deea; }
+@media (prefers-color-scheme: dark) { :root[data-look]:not([data-theme="light"]) { --accent: #729afa; --accent-hover: #8daffc; --accent-soft: rgb(114 154 250 / 0.14); --accent-glow: rgb(114 154 250 / 0.2); --on-accent: #0b111f; --fx-2: #aebb48; --fx-3: #bac856; --bg: #0b0f19; --bg-elevated: #111620; --surface: #141925; --surface-2: #1c222d; --surface-3: #262b38; --border: #2b303b; --border-strong: #3d424d; --line: #2b303b; } }
+:root[data-look][data-theme="dark"] { --accent: #729afa; --accent-hover: #8daffc; --accent-soft: rgb(114 154 250 / 0.14); --accent-glow: rgb(114 154 250 / 0.2); --on-accent: #0b111f; --fx-2: #aebb48; --fx-3: #bac856; --bg: #0b0f19; --bg-elevated: #111620; --surface: #141925; --surface-2: #1c222d; --surface-3: #262b38; --border: #2b303b; --border-strong: #3d424d; --line: #2b303b; }</style>
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.min.js" data-fx>
+<link rel="modulepreload" href="fx3d.js" data-fx>
 </head>
 <body>
   <noscript><p style="margin:16px;padding:12px 16px;border-radius:8px;background:#fff7ed;color:#9a3412;border:1px solid #fdba74;font-family:system-ui,sans-serif">This interactive demo requires JavaScript. Please enable it to run the demo in your browser.</p></noscript>
