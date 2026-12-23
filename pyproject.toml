@@ -9,7 +9,7 @@ description = "A search engine from scratch in Python: inverted index with posit
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Umer Hashmi" }]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 classifiers = [
   "Programming Language :: Python :: 3",
   "Topic :: Text Processing :: Indexing",

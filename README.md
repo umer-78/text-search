@@ -22,7 +22,7 @@ normalis             1          3    1.312       1.1823
 total                                            6.2266
 ```
 
-- **115 tests**, Python 3.10–3.12, standard library only
+- **115 tests**, Python 3.11–3.14, standard library only
 - Every claim below is asserted by a test, including the two places where the
   textbook version of the algorithm is wrong and this one deviates
 
